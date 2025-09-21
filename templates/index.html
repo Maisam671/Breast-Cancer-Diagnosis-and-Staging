@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Welcome</title>
+        <!-- Link to the external CSS file -->
+        <link rel="stylesheet" href="/static/css/secondstyle.css">
+    
+    </head>
+<body>
+    <div class="form-container">
+       
+        <form method="POST">
+            <label for="T_Stage">T Stage:</label>
+            <input type="text" id="T_Stage" name="T_Stage" required>
+
+            <label for="N_Stage">N Stage:</label>
+            <input type="text" id="N_Stage" name="N_Stage" required>
+
+            <label for="A_Stage">A Stage:</label>
+            <input type="text" id="A_Stage" name="A_Stage" required>
+
+            <label for="Status">Status:</label>
+            <input type="text" id="Status" name="Status" required>
+
+            <label for="Tumor_Size">Tumor Size:</label>
+            <input type="text" id="Tumor_Size" name="Tumor_Size" required>
+
+            <label for="Regional_Node_Examined">Regional Node Examined:</label>
+            <input type="text" id="Regional_Node_Examined" name="Regional_Node_Examined" required>
+
+            <label for="Regional_Node_Positive">Regional Node Positive:</label>
+            <input type="text" id="Regional_Node_Positive" name="Regional_Node_Positive" required>
+
+            <button type="submit">Classify</button>
+        </form>
+        
+       
+            <h2>Cancer Stage: {{ classify }}</h2>
+      
+    </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>KNN Prediction</title>
+        <link rel="stylesheet" href="/static/css/style3.css">
+    </head>
+    <body>
+        <form method="POST">
+            {% for feature in [
+                'concave_points_worst', 'perimeter_worst', 'concave_points_mean',
+                'radius_worst', 'perimeter_mean', 'area_worst', 'radius_mean',
+                'area_mean', 'concavity_mean', 'concavity_worst', 
+                'compactness_mean', 'compactness_worst', 'radius_se',
+                'perimeter_se', 'area_se', 'texture_worst', 
+                'smoothness_worst', 'symmetry_worst', 'texture_mean', 
+                'concave_points_se'
+            ] %}
+                {% if loop.index is odd %}
+                <div class="row">
+                {% endif %}
+                
+                <div class="form-group">
+                    <label for="{{ feature }}">{{ feature.replace('_', ' ').capitalize() }}:</label>
+                    <input type="text" id="{{ feature }}" name="{{ feature }}" required>
+                </div>
+
+                {% if loop.index is even or loop.last %}
+                </div>
+                {% endif %}
+            {% endfor %}
+            
+            <button type="submit">Predict</button>
+        </form>
+        
+        {% if prediction is not none %}
+            <h2>Prediction: {{ prediction }}</h2>
+
+            <!-- Show the "Go to Index" button only if prediction is 1 -->
+            {% if prediction == 1 %}
+               <a href="{{ url_for('classify') }}">
+                   <button class="pink-button">Start Diagnosis</button>
+               </a>
+            {% endif %}
+        {% endif %}
+        
+    </body>
+</html>

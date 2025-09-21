@@ -1,0 +1,75 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background: url('../images/image1.png') no-repeat center center fixed;
+    margin: 0;
+    padding: 10px;
+    background-size: cover;
+    background-color: #f4f4f9;
+    color:#f6f1f1
+    
+}
+
+/* Form container */
+form {
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: rgba(240, 164, 177, 0.7);  /* Light pink with some transparency */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Row styling */
+.row {
+    display: flex;
+    justify-content: space-between; /* Space between two fields */
+    margin-bottom: 15px; /* Add space between rows */
+}
+
+/* Individual field container */
+.form-group {
+    flex: 0 0 48%; /* Each field takes 48% of the row width */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+/* Input fields */
+input[type="text"] {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Submit button styling */
+button {
+    background-color: pink;  /* Pink color */
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 640px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #fa62e4;
+}
+
+/* Prediction result styling */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+}

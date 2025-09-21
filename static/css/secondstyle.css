@@ -1,0 +1,66 @@
+    /* General styling for the body */
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: url('../images/image1.png') no-repeat center center fixed;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: white;
+    }
+
+    /* Styling the container box */
+    .form-container {
+        background-color: rgba(240, 164, 177, 0.7);  /* Light pink with some transparency */
+        padding: 20px 40px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+        text-align: center;
+        width: 550px;
+    }
+
+    /* Styling the heading */
+    h1 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        color: white;
+    }
+
+    /* Styling the labels and inputs */
+    label {
+        display: block;
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    /* Styling the button */
+    button {
+        background-color: #ff69b4; /* Hot pink */
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    button:hover {
+        background-color: #ff1493; /* A darker shade of pink */
+    }
+
+    /* Styling the prediction text */
+    h2 {
+        margin-top: 20px;
+        color: white;
+    }

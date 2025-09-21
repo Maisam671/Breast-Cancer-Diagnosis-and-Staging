@@ -1,0 +1,39 @@
+/* Set the background image */
+body, html {
+    height: 100%;
+    margin: 0;
+    background: url('../images/firstcover.png') no-repeat center center fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Center the content vertically and horizontally */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    position: absolute;
+    top: 60%;
+    left:2%;
+    transform: translateY(-25%); /* Moves the container down a little from the middle */
+    width: 100%;
+}
+
+/* Style the button */
+.pink-button {
+    background-color: pink;  /* Pink color */
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 240px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.pink-button:hover {
+    background-color: #ff66b2; /* Slightly darker pink on hover */
+}
